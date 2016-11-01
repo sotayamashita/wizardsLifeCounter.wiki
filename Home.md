@@ -10,3 +10,5 @@ for common problems and solutions.
 ~
 Process terminated. Press <enter> to close the window
 ```
+
+https://github.com/facebook/react-native/issues/9309
