@@ -1,3 +1,5 @@
+## Troubleshooting
+
 ```
 ERROR  watch null EMFILE
 {"code":"EMFILE","errno":"EMFILE","syscall":"watch null","filename":null}
