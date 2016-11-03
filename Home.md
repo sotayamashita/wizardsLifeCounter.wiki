@@ -1,3 +1,7 @@
+## 
+
+* Setup Redux - [36ebc7a](https://github.com/sotayamashita/wizardsLifeCounter/commit/36ebc7aa0b14ba00982ef99d33350a235780f1ed)
+
 ## Troubleshooting
 
 ```
