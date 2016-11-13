@@ -1,5 +1,3 @@
-## 
-
 * Setup Redux - [36ebc7a](https://github.com/sotayamashita/wizardsLifeCounter/commit/36ebc7aa0b14ba00982ef99d33350a235780f1ed)
 * Setup ESLint - [846a01](https://github.com/sotayamashita/wizardsLifeCounter/commit/846a01fe919eeb36c5269ba0e35a07380b8074d7)
 * Setup Flow - [43cbe79](https://github.com/sotayamashita/wizardsLifeCounter/commit/43cbe790ecd9d1c34d155bf2d5610b127531d691)
