@@ -1,6 +1,12 @@
 ## Development
 
-### with Jetbrain
+### Foundamental
+
+### with JetBrains
+
+- [Using External tools: ESLint autofix and React Native](https://blog.jetbrains.com/webstorm/2016/08/using-external-tools/)
+- [WebStorm 2016.3 released: Flow, better TypeScript support, debugging React Native apps, Stylelint, and more](https://blog.jetbrains.com/webstorm/2016/11/webstorm-2016-3/)
+- [WebStorm 2016.3 EAP, 163.6512: React Native](https://blog.jetbrains.com/webstorm/2016/10/webstorm-2016-3-eap-163-6512/)
 
 ## Troubleshooting
 
