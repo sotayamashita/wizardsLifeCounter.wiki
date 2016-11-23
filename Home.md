@@ -26,4 +26,5 @@ PCH was compiled with module cache path '/Users/me/place1/ios/build/ModuleCache/
 
 ```
 rm -rf /path/to/ios/build
+react-native run-ios
 ```
