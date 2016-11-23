@@ -1,7 +1,7 @@
 #### Contents
 
 - [Tips](#tips)
-- [Troubleshooting](#trabouleshooting)
+- [Troubleshooting](#troubleshooting)
 
 ## Tips
 
