@@ -10,6 +10,10 @@
 
 Jetbrain provides powerful editors and supports React Native. If you have editors, there is no reason not to use them in your development. I have collected great link to boost your development.
 
+**Enable Flow**
+
+`Preferences > Languages & Frameworks > JavaScript > JavaScript Language version`. You should choose flow.
+
 - [Using the Flow Type Checker](https://www.jetbrains.com/help/webstorm/2016.3/using-the-flow-type-checker.html)
 - [Using External tools: ESLint autofix and React Native](https://blog.jetbrains.com/webstorm/2016/08/using-external-tools/)
 - [Flow, better TypeScript support, debugging React Native apps, Stylelint, and more](https://blog.jetbrains.com/webstorm/2016/11/webstorm-2016-3/)
