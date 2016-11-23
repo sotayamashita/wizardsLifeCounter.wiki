@@ -1,6 +1,7 @@
 #### Contents
 
 - [Tips](#tips)
+- [FGQ](#frequently-google-questions)
 - [Troubleshooting](#troubleshooting)
 
 ## Tips
@@ -12,6 +13,14 @@ Jetbrain provides powerful editors and supports React Native. If you have editor
 - [Using External tools: ESLint autofix and React Native](https://blog.jetbrains.com/webstorm/2016/08/using-external-tools/)
 - [Flow, better TypeScript support, debugging React Native apps, Stylelint, and more](https://blog.jetbrains.com/webstorm/2016/11/webstorm-2016-3/)
 - [WebStorm 2016.3 EAP, 163.6512: React Native](https://blog.jetbrains.com/webstorm/2016/10/webstorm-2016-3-eap-163-6512/)
+
+## Frequently Google Questions
+
+### How to upgrade react native self ?
+
+```
+react-native upgrade
+```
 
 ## Troubleshooting
 
