@@ -1,7 +1,5 @@
 ## Development
 
-### Foundamental
-
 ### with JetBrains
 
 - [Using External tools: ESLint autofix and React Native](https://blog.jetbrains.com/webstorm/2016/08/using-external-tools/)
