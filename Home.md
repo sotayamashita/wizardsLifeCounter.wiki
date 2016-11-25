@@ -4,6 +4,7 @@
 - [Tips](#tips)
 - [FGQ](#frequently-google-questions)
 - [Troubleshooting](#troubleshooting)
+- [References](#references)
 
 ## Features
 
@@ -65,3 +66,7 @@ PCH was compiled with module cache path '/Users/me/place1/ios/build/ModuleCache/
 rm -rf /path/to/ios/build
 react-native run-ios
 ```
+
+## Referencese
+
+- [Awesome React Native](https://github.com/jondot/awesome-react-native)
