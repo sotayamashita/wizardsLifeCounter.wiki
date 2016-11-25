@@ -10,6 +10,10 @@
 
 ## Features
 
+### Update with Code Push
+
+https://microsoft.github.io/code-push/
+
 ### Push notification
 
 - [OneSignal](https://medium.com/differential/react-native-push-notifications-with-onesignal-9db6a7d75e1e#.sry8bp9un)
