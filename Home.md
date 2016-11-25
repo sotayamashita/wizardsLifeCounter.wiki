@@ -67,6 +67,6 @@ rm -rf /path/to/ios/build
 react-native run-ios
 ```
 
-## Referencese
+## References
 
 - [Awesome React Native](https://github.com/jondot/awesome-react-native)
