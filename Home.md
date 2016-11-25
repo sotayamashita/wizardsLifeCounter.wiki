@@ -1,3 +1,5 @@
+:warning: It will be moved to [sotayamashita/knowledge](https://github.com/sotayamashita/knowledge) after the knowledge of it is accumulated. 
+
 #### Contents
 
 - [Features](#features)
