@@ -12,34 +12,24 @@
 
 ### Update with Code Push
 
-Install CodePush into your project：
+```bash
+$ sudo npm install -g code-push-cli
 
-```
-yarn add react-native-code-push@latest
-```
+$ code-push register
+A browser is being launched to authenticate your account. Follow the instructions it displays to complete your registration.
+Enter your access key:  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
-Prepare a `Podfile`:
+Successfully logged-in. Your session file was written to /path/to/.code-push.config. You can run the code-push logout command at any time to delete this file and terminate your session.
 
-```
-cd ios
-pod init
-```
-
-Add CodePush into the `Podfile`
-
-```diff
-# Uncomment this line to define a global platform for your project
-# platform :ios, '8.0'
-# Uncomment this line if you're using Swift
-# use_frameworks!
-
-target 'wizardsLifeCounter' do
-+    pod 'CodePush', :path => '../node_modules/react-native-code-push'
-end
-
-target 'wizardsLifeCounterTests' do
-
-end
+$ code-push app add wizardsLifeCounter
+Successfully added the "wizardsLifeCounter" app, along with the following default deployments:
+┌────────────┬───────────────────────────────────────┐
+│ Name       │ Deployment Key                        │
+├────────────┼───────────────────────────────────────┤
+│ Production │ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx │
+├────────────┼───────────────────────────────────────┤
+│ Staging    │ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx │
+└────────────┴───────────────────────────────────────┘
 ```
 
 - [Microsoft/react-native-code-push](https://github.com/Microsoft/react-native-code-push)
