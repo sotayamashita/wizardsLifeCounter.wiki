@@ -12,20 +12,20 @@
 
 ### Update with Code Push
 
-Code Push 追加：
+Install CodePush into your project：
 
 ```
 yarn add react-native-code-push@latest
 ```
 
-Podfile を用意：
+Prepare a `Podfile`:
 
 ```
 cd ios
 pod init
 ```
 
-Podfile に Code Push を追加：
+Add CodePush into the `Podfile`
 
 ```diff
 # Uncomment this line to define a global platform for your project
