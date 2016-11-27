@@ -12,7 +12,7 @@
 
 ### Update with Code Push
 
-https://microsoft.github.io/code-push/
+- [Microsoft/react-native-code-push](https://github.com/Microsoft/react-native-code-push)
 
 ### Push notification
 
