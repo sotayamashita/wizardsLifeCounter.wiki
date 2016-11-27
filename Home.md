@@ -32,6 +32,16 @@ Successfully added the "wizardsLifeCounter" app, along with the following defaul
 └────────────┴───────────────────────────────────────┘
 ```
 
+```javascript
+import CodePush from "react-native-code-push";
+
+class WizardsLifeCounter extends Component {
+    componentDidMount() {
+          CodePush.sync({installMode: CodePush.InstallMode.ON_NEXT_RESUME});
+    }
+}
+```
+
 - [Microsoft/react-native-code-push](https://github.com/Microsoft/react-native-code-push)
 
 ### Push notification
