@@ -12,6 +12,36 @@
 
 ### Update with Code Push
 
+Code Push 追加：
+
+```
+yarn add react-native-code-push@latest
+```
+
+Podfile を用意：
+
+```
+cd ios
+pod init
+```
+
+Podfile に Code Push を追加：
+
+```diff
+# Uncomment this line to define a global platform for your project
+# platform :ios, '8.0'
+# Uncomment this line if you're using Swift
+# use_frameworks!
+
+target 'wizardsLifeCounter' do
++    pod 'CodePush', :path => '../node_modules/react-native-code-push'
+end
+
+target 'wizardsLifeCounterTests' do
+
+end
+```
+
 - [Microsoft/react-native-code-push](https://github.com/Microsoft/react-native-code-push)
 
 ### Push notification
