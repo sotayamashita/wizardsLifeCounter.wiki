@@ -106,3 +106,4 @@ react-native run-ios
 ## References
 
 - [Awesome React Native](https://github.com/jondot/awesome-react-native)
+- [mxstbr/react-boilerplate](https://github.com/mxstbr/react-boilerplate)
