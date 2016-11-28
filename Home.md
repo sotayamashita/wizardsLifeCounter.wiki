@@ -72,6 +72,14 @@ Jetbrain provides powerful editors and supports React Native. If you have editor
 react-native upgrade
 ```
 
+### How to run on device 
+
+1. Connect your device with machine
+1. Open Xcode
+1. Build and run
+
+- [Running On Device](https://facebook.github.io/react-native/docs/running-on-device.html#content)
+
 ## Troubleshooting
 
 ### ERROR  watch null EMFILE
