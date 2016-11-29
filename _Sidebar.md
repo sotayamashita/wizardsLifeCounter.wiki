@@ -1,4 +1,3 @@
-![Node.js logo](https://cloud.githubusercontent.com/assets/43438/13207731/d7c62f3e-d94c-11e5-8ff8-f32c74b13cc3.png)
-<sub><strong><a href="https://github.com/sotayamashita/wizardsLifeCounter/wiki">HOME</a></strong>
-
-
+<p>
+<img src="https://cloud.githubusercontent.com/assets/1587053/20551240/4ed20c30-b181-11e6-9038-c9f876323671.png" width="50"> 
+</p>
