@@ -64,26 +64,8 @@ Jetbrain provides powerful editors and supports React Native. If you have editor
 - [Flow, better TypeScript support, debugging React Native apps, Stylelint, and more](https://blog.jetbrains.com/webstorm/2016/11/webstorm-2016-3/)
 - [WebStorm 2016.3 EAP, 163.6512: React Native](https://blog.jetbrains.com/webstorm/2016/10/webstorm-2016-3-eap-163-6512/)
 
-## Frequently Google Questions
-
-### How to upgrade react native self ?
-
-```
-react-native upgrade
-```
-
-### How to run on device for debug
-
-### How to run on device for production
-**iOS**
-
-1. Open Keychain and `Certificate Assistant` > `Request a Certificate From a Cerificate Authority ...`
-1. ( Developer) - Certificates: Add iOS "Certificate"
-1. ( Developer) - Identifiers: Registering an App ID and choose `Explicit App ID`
-1. ( Developer) - Provisioning Profiles: `Add iOS Provisioning Profiles` > `Distribution` > `App Store`
 
 ## Troubleshooting
-
 ### ERROR  watch null EMFILE
 ```
 ERROR  watch null EMFILE
@@ -97,21 +79,19 @@ for common problems and solutions.
 ~
 Process terminated. Press <enter> to close the window
 ```
-
 https://github.com/facebook/react-native/issues/9309
 
 
 ### PCH was compiled with module cache path 
-
 ```
 PCH was compiled with module cache path '/Users/me/place1/ios/build/ModuleCache/3R9LOJFOBFZVJ', but the path is currently
   '/Users/me/place2/app/ios/build/ModuleCache/3R9LOJFOBFZVJ'
 ```
-
 ```
 rm -rf /path/to/ios/build
 react-native run-ios
 ```
+
 
 ## References
 
