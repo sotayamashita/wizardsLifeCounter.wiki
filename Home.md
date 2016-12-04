@@ -72,13 +72,15 @@ Jetbrain provides powerful editors and supports React Native. If you have editor
 react-native upgrade
 ```
 
-### How to run on device 
+### How to run on device for debug
 
-1. Connect your device with machine
-1. Open Xcode
-1. Build and run
+### How to run on device for production
 
-- [Running On Device](https://facebook.github.io/react-native/docs/running-on-device.html#content)
+**iOS**
+
+> Building an app for distribution in the App Store requires using the Release scheme in Xcode. To do this, go to Product → Scheme → Edit Scheme (cmd + <), make sure you're in the Run tab from the side, and set the Build Configuration dropdown to Release.
+
+http://facebook.github.io/react-native/docs/running-on-device.html
 
 ## Troubleshooting
 
