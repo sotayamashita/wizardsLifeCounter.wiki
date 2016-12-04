@@ -75,12 +75,13 @@ react-native upgrade
 ### How to run on device for debug
 
 ### How to run on device for production
-
 **iOS**
 
-> Building an app for distribution in the App Store requires using the Release scheme in Xcode. To do this, go to Product → Scheme → Edit Scheme (cmd + <), make sure you're in the Run tab from the side, and set the Build Configuration dropdown to Release.
-
-http://facebook.github.io/react-native/docs/running-on-device.html
+1. Open Keychain and `Certificate Assistant` > `Request a Certificate From a Cerificate Authority ...`
+1. 
+1. Open Apple Developer Center with Safari
+2. Create certificates and select `App Store and Ad Hoc`
+3. 
 
 ## Troubleshooting
 
@@ -117,3 +118,4 @@ react-native run-ios
 
 - [Awesome React Native](https://github.com/jondot/awesome-react-native)
 - [mxstbr/react-boilerplate](https://github.com/mxstbr/react-boilerplate)
+- [Maintaining Your Signing Identities and Certificates](https://developer.apple.com/library/content/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingCertificates/MaintainingCertificates.html)
