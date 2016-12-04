@@ -78,10 +78,9 @@ react-native upgrade
 **iOS**
 
 1. Open Keychain and `Certificate Assistant` > `Request a Certificate From a Cerificate Authority ...`
-1. 
-1. Open Apple Developer Center with Safari
-2. Create certificates and select `App Store and Ad Hoc`
-3. 
+1. ( Developer) - Certificates: Add iOS "Certificate"
+1. ( Developer) - Identifiers: Registering an App ID and choose `Explicit App ID`
+1. ( Developer) - Provisioning Profiles: `Add iOS Provisioning Profiles` > `Distribution` > `App Store`
 
 ## Troubleshooting
 
