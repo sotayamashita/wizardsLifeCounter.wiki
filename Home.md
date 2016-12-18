@@ -33,7 +33,8 @@ Process terminated. Press <enter> to close the window
 - https://github.com/facebook/react-native/issues/9309
 
 
-> PCH was compiled with module cache path 
+> PCH was compiled with module cache path
+
 ```
 PCH was compiled with module cache path '/Users/me/place1/ios/build/ModuleCache/3R9LOJFOBFZVJ', but the path is currently
   '/Users/me/place2/app/ios/build/ModuleCache/3R9LOJFOBFZVJ'
