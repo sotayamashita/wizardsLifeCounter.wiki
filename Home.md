@@ -18,7 +18,7 @@ Jetbrain provides powerful editors and supports React Native. If you have editor
 ## Troubleshooting
 ### ERROR  watch null EMFILE
 
-> ```
+>```
 ERROR  watch null EMFILE
 {"code":"EMFILE","errno":"EMFILE","syscall":"watch null","filename":null}
 Error: watch null EMFILE
