@@ -1,3 +1,10 @@
+## What's included
+
+- [React]()
+- [Redux]()
+- [styled-components](https://github.com/styled-components/styled-components)
+
+
 ## Tips
 ### Development with JetBrains
 
