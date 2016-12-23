@@ -1,9 +1,8 @@
 ## What's included
-
-- [React]()
-- [Redux]()
-- [styled-components](https://github.com/styled-components/styled-components)
-
+- [React](https://facebook.github.io/react/)
+- [Redux](https://github.com/reactjs/redux)
+- [React Native](https://facebook.github.io/react-native/)
+- [Material design Icons](https://github.com/google/material-design-icons/)
 
 ## Tips
 ### Development with JetBrains
