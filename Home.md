@@ -4,7 +4,7 @@ If you want to know this roadmap, please see [Trello](https://trello.com/b/MX4lB
 - [React](https://facebook.github.io/react/)
 - [Redux](https://github.com/reactjs/redux)
 - [React Native](https://facebook.github.io/react-native/)
-- [Material design Icons](https://github.com/google/material-design-icons/) <small>[Apache License](https://github.com/google/material-design-icons/blob/master/LICENSE)</small>
+- [Material design Icons](https://github.com/google/material-design-icons/) <sub>[Apache License](https://github.com/google/material-design-icons/blob/master/LICENSE)</sub>
 
 ## Tips
 ### Development with JetBrains
