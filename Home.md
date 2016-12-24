@@ -1,9 +1,11 @@
 If you want to know this roadmap, please see [Trello](https://trello.com/b/MX4lBfXs/wizardslifecounter) :dog2:
 
 ## What's included
-- [React](https://facebook.github.io/react/)
+- [React](https://github.com/facebook/react)
 - [Redux](https://github.com/reactjs/redux)
-- [React Native](https://facebook.github.io/react-native/) ([BSD License](https://github.com/google/material-design-icons/blob/master/LICENSE))
+- [React Native](https://github.com/facebook/react-native) ([BSD License](https://github.com/google/material-design-icons/blob/master/LICENSE))
+- [ESLint](https://github.com/eslint/eslint)
+- [Flowtype](https://github.com/facebook/flow)
 - [Material design Icons](https://github.com/google/material-design-icons/) ([Apache License](https://github.com/google/material-design-icons/blob/master/LICENSE))
 
 ## Tips
