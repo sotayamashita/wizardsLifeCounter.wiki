@@ -1,3 +1,5 @@
+If you want to know this roadmap, please see [Trello](https://trello.com/b/MX4lBfXs/wizardslifecounter) :dog2:
+
 ## What's included
 - [React](https://facebook.github.io/react/)
 - [Redux](https://github.com/reactjs/redux)
