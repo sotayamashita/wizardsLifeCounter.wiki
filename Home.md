@@ -3,8 +3,8 @@ If you want to know this roadmap, please see [Trello](https://trello.com/b/MX4lB
 ## What's included
 - [React](https://facebook.github.io/react/)
 - [Redux](https://github.com/reactjs/redux)
-- [React Native](https://facebook.github.io/react-native/)
-- [Material design Icons](https://github.com/google/material-design-icons/) <sub>[Apache License](https://github.com/google/material-design-icons/blob/master/LICENSE)</sub>
+- [React Native](https://facebook.github.io/react-native/) ([BSD License](https://github.com/google/material-design-icons/blob/master/LICENSE))
+- [Material design Icons](https://github.com/google/material-design-icons/) ([Apache License](https://github.com/google/material-design-icons/blob/master/LICENSE))
 
 ## Tips
 ### Development with JetBrains
