@@ -1,7 +1,7 @@
 > If you want to know this roadmap, please see [Trello](https://trello.com/b/MX4lBfXs/wizardslifecounter) :dog2:
 
 #### Contents
-- [What's included](#)
+- [What's included](#whats-included)
 - [Tips](#tips)
 - [Troubleshooting](#Troubleshooting)
 - [References](#references)
