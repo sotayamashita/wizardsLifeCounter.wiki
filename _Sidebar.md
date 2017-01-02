@@ -3,4 +3,4 @@
 </p>
 <sub><strong><a href="https://github.com/sotayamashita/wizardsLifeCounter.org/wiki">HOME</a></strong>
 
-- <sub>[[Open Source Libraries]]</sub>
+- [[Open Source Libraries]]
