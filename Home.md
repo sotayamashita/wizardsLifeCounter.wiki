@@ -1,4 +1,11 @@
-If you want to know this roadmap, please see [Trello](https://trello.com/b/MX4lBfXs/wizardslifecounter) :dog2:
+> If you want to know this roadmap, please see [Trello](https://trello.com/b/MX4lBfXs/wizardslifecounter) :dog2:
+
+#### Contents
+- [What's included](#)
+- [Tips](#tips)
+- [Troubleshooting](#Troubleshooting)
+- [References](#references)
+
 
 ## What's included
 - [React](https://github.com/facebook/react) ([BSD License](https://github.com/facebook/react/blob/master/LICENSE))
@@ -9,25 +16,22 @@ If you want to know this roadmap, please see [Trello](https://trello.com/b/MX4lB
 - [Styled Components](https://github.com/styled-components/styled-components) ([MIT](https://github.com/styled-components/styled-components/blob/master/LICENSE))
 - [Material design Icons](https://github.com/google/material-design-icons/) ([Apache License](https://github.com/google/material-design-icons/blob/master/LICENSE))
 
+
 ## Tips
 ### Development with JetBrains
-
 Jetbrain provides powerful editors and supports React Native. If you have editors, there is no reason not to use them in your development. I have collected great link to boost your development.
 
 **Enable Flow**
-
-`Preferences > Languages & Frameworks > JavaScript > JavaScript Language version`. You should choose flow.
+`Preferences > Languages & Frameworks > JavaScript > JavaScript Language version`. You should choose flow:
 
 - [Using the Flow Type Checker](https://www.jetbrains.com/help/webstorm/2016.3/using-the-flow-type-checker.html)
 - [Using External tools: ESLint autofix and React Native](https://blog.jetbrains.com/webstorm/2016/08/using-external-tools/)
 - [Flow, better TypeScript support, debugging React Native apps, Stylelint, and more](https://blog.jetbrains.com/webstorm/2016/11/webstorm-2016-3/)
 - [WebStorm 2016.3 EAP, 163.6512: React Native](https://blog.jetbrains.com/webstorm/2016/10/webstorm-2016-3-eap-163-6512/)
 
-### Building your app for production 
-
 
 ## Troubleshooting
-### ERROR  watch null EMFILE
+**ERROR  watch null EMFILE**
 ```
 ERROR  watch null EMFILE
 {"code":"EMFILE","errno":"EMFILE","syscall":"watch null","filename":null}
@@ -42,7 +46,7 @@ Process terminated. Press <enter> to close the window
 ```
 See https://github.com/facebook/react-native/issues/9309
 
-### PCH was compiled with module cache path
+**PCH was compiled with module cache path**
 ```
 PCH was compiled with module cache path '/Users/me/place1/ios/build/ModuleCache/3R9LOJFOBFZVJ', but the path is currently
   '/Users/me/place2/app/ios/build/ModuleCache/3R9LOJFOBFZVJ'
