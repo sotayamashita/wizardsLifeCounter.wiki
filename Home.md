@@ -6,7 +6,7 @@ If you want to know this roadmap, please see [Trello](https://trello.com/b/MX4lB
 - [React Native](https://github.com/facebook/react-native) ([BSD License](https://github.com/google/material-design-icons/blob/master/LICENSE))
 - [ESLint](https://github.com/eslint/eslint) ([?](https://github.com/eslint/eslint/blob/master/LICENSE))
 - [Flowtype](https://github.com/facebook/flow) ([BSD License](https://github.com/facebook/flow/blob/master/LICENSE))
-- [Styled Components] ([MIT](https://github.com/styled-components/styled-components/blob/master/LICENSE))
+- [Styled Components](https://github.com/styled-components/styled-components) ([MIT](https://github.com/styled-components/styled-components/blob/master/LICENSE))
 - [Material design Icons](https://github.com/google/material-design-icons/) ([Apache License](https://github.com/google/material-design-icons/blob/master/LICENSE))
 
 ## Tips
