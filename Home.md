@@ -6,6 +6,9 @@
 - [Troubleshooting](#Troubleshooting)
 - [References](#references)
 
+## CI
+- Travis CI
+- Snyk
 
 ## What's included
 - [React](https://github.com/facebook/react) ([BSD License](https://github.com/facebook/react/blob/master/LICENSE))
