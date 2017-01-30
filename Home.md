@@ -39,7 +39,7 @@ Jetbrain provides powerful editors and supports React Native. If you have editor
 - [WebStorm 2016.3 EAP, 163.6512: React Native](https://blog.jetbrains.com/webstorm/2016/10/webstorm-2016-3-eap-163-6512/)
 
 
-## Troubleshooting
+## Troubleshooting :warning:
 **ERROR  watch null EMFILE**
 ```
 ERROR  watch null EMFILE
