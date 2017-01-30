@@ -11,14 +11,20 @@
 - Snyk
 
 ## What's included
-- [React](https://github.com/facebook/react) ([BSD License](https://github.com/facebook/react/blob/master/LICENSE))
-- [Redux](https://github.com/reactjs/redux) ([MIT](https://github.com/reactjs/redux/blob/master/LICENSE.md))
-- [React Native](https://github.com/facebook/react-native) ([BSD License](https://github.com/google/material-design-icons/blob/master/LICENSE))
-- [ESLint](https://github.com/eslint/eslint) ([?](https://github.com/eslint/eslint/blob/master/LICENSE))
-- [Flowtype](https://github.com/facebook/flow) ([BSD License](https://github.com/facebook/flow/blob/master/LICENSE))
-- [Styled Components](https://github.com/styled-components/styled-components) ([MIT](https://github.com/styled-components/styled-components/blob/master/LICENSE))
-- [Material design Icons](https://github.com/google/material-design-icons/) ([Apache License](https://github.com/google/material-design-icons/blob/master/LICENSE))
+- [React](https://github.com/facebook/react) 
+- [Redux](https://github.com/reactjs/redux) 
+- [React Native](https://github.com/facebook/react-native) 
+- [ESLint](https://github.com/eslint/eslint)
+- [Flowtype](https://github.com/facebook/flow) 
+- [Styled Components](https://github.com/styled-components/styled-components)
+- [Material design Icons](https://github.com/google/material-design-icons/)
+- [Enzyme](http://airbnb.io/enzyme/)
 
+## Writing Test
+### Components Test with Enzyme
+
+- [Using Enzyme to Test Components in React Native](https://github.com/airbnb/enzyme/blob/master/docs/guides/react-native.md)
+- [Enzyme | Redux](http://redux.js.org/docs/recipes/WritingTests.html#components)
 
 ## Tips
 ### Development with JetBrains
