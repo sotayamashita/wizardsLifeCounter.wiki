@@ -1,1 +1,1 @@
-**Questions or need help?** [Open an Issue](https://github.com/sotayamashita/wizardsLifeCounter/issues/new?labels=wiki) !
+<h2 class="blog-feedback-header with-twitter">Have feedback on this post? Let <a href="https://twitter.com/intent/tweet?text=@github%20&amp;related=github&amp;url=https://github.com/blog/2316-organize-your-experts-with-ad-hoc-teams" target="blank">@github</a> know on Twitter.</h2><p class="blog-feedback-description">Need help or found a bug? <a href="/contact">Contact us</a>.</p>
